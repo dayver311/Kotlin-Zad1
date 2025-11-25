@@ -1,9 +1,11 @@
 import kotlin.math.min
 
 fun main() {
-    Zad1()
-    Zad2()
-    Zad3()
+    println("Какое задание запустить? \n 1, 2, 3?")
+    val a = readln()
+    if (a=="1") Zad1()
+    else if(a=="2") Zad2()
+    else if(a=="3") Zad3()
 }
 //Задание1
 fun Zad1(){
@@ -27,9 +29,9 @@ fun Zad2() {
     println("Напишите кол-во лайков: ")
     val likes: Int = readln().toInt()
     var Stroka:String = ""
-    if (likes % 10 == 1) Stroka= "человеку"
-    else if(likes % 10==2 || likes % 10==3 ||likes % 10==4) Stroka="людям"
-    else Stroka = "Человекам"
+    if(likes == 1 || likes % 10 == 1 && likes !=11) Stroka = "Человеку"
+    else if(likes ==11||likes % 10==2 || likes % 10==3 ||likes % 10==4) Stroka="Людям"
+    else Stroka = "Людям"
     val Stroka2 = "Понравилась $likes $Stroka"
     println(Stroka2)
 }
